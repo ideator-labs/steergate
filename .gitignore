@@ -1,0 +1,3 @@
+.steergate/
+node_modules/
+*.log

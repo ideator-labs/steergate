@@ -1,0 +1,17 @@
+{
+  "name": "steergate",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Deterministic structural-commitment steering gates for unattended coding-agent factories",
+  "license": "MIT",
+  "bin": {
+    "steergate": "./src/cli.ts"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "demo": "./demo.sh"
+  }
+}
